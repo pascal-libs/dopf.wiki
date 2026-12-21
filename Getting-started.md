@@ -141,7 +141,7 @@ What is going on, line by line:
 
 **The entity class.** A plain class with published properties. Each published property becomes a column of the same name; `Id` is the primary key, because the table's primary key list defaults to `id`. The examples use `{$mode objfpc}{$H+}`, in which a class descending from `TObject` carries the RTTI of its published properties. Details in [[Entities & mapping|Entities-and-mapping]].
 
-**The OPF.** `specialize TdGSQLdbEntityOpf<TPerson>` is the data access object for `TPerson`; `'person'` names the table (the name is lower-cased and used unquoted in every statement, so it cannot carry a schema prefix or a reserved word). This flavour owns one `TPerson` instance, `Opf.Entity`, that every call works on; its sibling `TdGSQLdbOpf<TPerson>` takes the entity as an argument instead (`Add(APerson)`, `Get(APerson)`, …).
+**The OPF.** `specialize TdGSQLdbEntityOpf<TPerson>` is the data access object for `TPerson`; `'person'` names the table (the name is lower-cased and used unquoted in every statement, so it has to be a name the server accepts as it is — a reserved word is not). This flavour owns one `TPerson` instance, `Opf.Entity`, that every call works on; its sibling `TdGSQLdbOpf<TPerson>` takes the entity as an argument instead (`Add(APerson)`, `Get(APerson)`, …).
 
 **Raw SQL when you need it.** `TdSQLdbQuery` is a thin wrapper of `TSQLQuery`; here it creates the table. `Execute` runs a statement that returns no cursor, `Open` runs a select (see [[Connection & transactions|Connection-and-transactions]] for the rules both follow).
 

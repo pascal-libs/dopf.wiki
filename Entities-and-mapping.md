@@ -116,14 +116,14 @@ Filters do not touch `Modify`'s and `Remove`'s `WHERE` — the key columns are a
 `Create(Con, 'Person')` stores `person`: the table name is lower-cased when assigned. It reaches every statement **unquoted**, so it has to be a name the server accepts as it is. The two paths treat a bad name differently:
 
 - The `CREATE TABLE` builder refuses anything but a plain identifier (a letter or an underscore first, then letters, digits and underscores): `EdSqlBuilder: Table name must be a plain identifier: "my table".`
-- The OPF's own statements pass the name through unchanged and the server complains. A table in another schema, for instance, cannot be addressed this way:
+- The OPF's own statements pass the name through unchanged, and the server is the one to complain. A schema prefix is not resolved by dOPF — on SQLite it fails:
 
   ```
   INSERT INTO myschema.person (name) VALUES (:name)
   ESQLDatabaseError: TSQLite3Connection : no such table: myschema.person
   ```
 
-  A table named like a reserved word (`order`) fails the same way — pick another name; the connection's active schema decides which schema is used.
+  (Whether a server takes `schema.table` as written was not verified here; the connection's active schema is the supported way.) A table named like a reserved word (`order`) fails the same way on every server — pick another name.
 
 Column names are quoted only when you set `Opf.FieldQuote` — `'"'` renders `"id", "name"` in the statements (`` ` `` is the MySQL spelling). Table names are never quoted.
 
