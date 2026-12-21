@@ -4,13 +4,13 @@ One page per unit, with the declarations as the source has them and a line on wh
 
 | Unit | Folder | Page |
 |---|---|---|
-| `dOpf` | `core/` | [[dOpf — exceptions, logger, brokers, connection, query, OPF|API-dOpf]] |
-| `dSQLdbBroker` | `brokers/` | [[dSQLdbBroker — the SQLdb back end and its specializations|API-dSQLdbBroker]] |
-| `dSqlBuilder` | `core/` | [[dSqlBuilder — table descriptor, statement builders, DDL records, criteria|API-dSqlBuilder]] |
-| `dOpfRelations` | `core/` | [[dOpfRelations — relation declarations, metadata, relational OPF|API-dOpfRelations]] |
-| `dOpfSession` | `core/` | [[dOpfSession — identity map, unit of work, session|API-dOpfSession]] |
-| `dOpfMigrator` | `core/` | [[dOpfMigrator — migrations, DDL, schema diff|API-dOpfMigrator]] |
-| `dUtils`, `dNullable`, `dOpfTableRegistry`, `dClasses` | `core/` | [[dUtils & the small units — mapping, nullable wrappers, table registry, base classes|API-dUtils]] |
+| `dOpf` | `core/` | [dOpf — exceptions, logger, brokers, connection, query, OPF](/pascal-libs/dopf/wiki/API-dOpf) |
+| `dSQLdbBroker` | `brokers/` | [dSQLdbBroker — the SQLdb back end and its specializations](/pascal-libs/dopf/wiki/API-dSQLdbBroker) |
+| `dSqlBuilder` | `core/` | [dSqlBuilder — table descriptor, statement builders, DDL records, criteria](/pascal-libs/dopf/wiki/API-dSqlBuilder) |
+| `dOpfRelations` | `core/` | [dOpfRelations — relation declarations, metadata, relational OPF](/pascal-libs/dopf/wiki/API-dOpfRelations) |
+| `dOpfSession` | `core/` | [dOpfSession — identity map, unit of work, session](/pascal-libs/dopf/wiki/API-dOpfSession) |
+| `dOpfMigrator` | `core/` | [dOpfMigrator — migrations, DDL, schema diff](/pascal-libs/dopf/wiki/API-dOpfMigrator) |
+| `dUtils`, `dNullable`, `dOpfTableRegistry`, `dClasses` | `core/` | [dUtils & the small units — mapping, nullable wrappers, table registry, base classes](/pascal-libs/dopf/wiki/API-dUtils) |
 
 `packages/dopfrt.pas` registers nothing and declares nothing: it exists to pull the ten units into the package `dOpfRT`.
 

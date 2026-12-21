@@ -71,7 +71,7 @@ The two session OPFs take the table name from `TdTableRegistry`, receive the ses
 
 | Generic | Declared in | Documented under |
 |---|---|---|
-| `TdGConnection`, `TdGQuery`, `TdGEntityQuery`, `TdGOpf`, `TdGEntityOpf`, `TdLogger` | `dOpf` | [[dOpf|API-dOpf]] |
-| `TdGSession` | `dOpfSession` | [[dOpfSession|API-dOpfSession]] |
-| `TdGRelationalOpf`, `TdGRelationalEntityOpf`, `TdRelationalEntity` | `dOpfRelations` | [[dOpfRelations|API-dOpfRelations]] |
-| `TdGMigrator` | `dOpfMigrator` | [[dOpfMigrator|API-dOpfMigrator]] |
+| `TdGConnection`, `TdGQuery`, `TdGEntityQuery`, `TdGOpf`, `TdGEntityOpf`, `TdLogger` | `dOpf` | [API — dOpf](/pascal-libs/dopf/wiki/API-dOpf) |
+| `TdGSession` | `dOpfSession` | [API — dOpfSession](/pascal-libs/dopf/wiki/API-dOpfSession) |
+| `TdGRelationalOpf`, `TdGRelationalEntityOpf`, `TdRelationalEntity` | `dOpfRelations` | [API — dOpfRelations](/pascal-libs/dopf/wiki/API-dOpfRelations) |
+| `TdGMigrator` | `dOpfMigrator` | [API — dOpfMigrator](/pascal-libs/dopf/wiki/API-dOpfMigrator) |
