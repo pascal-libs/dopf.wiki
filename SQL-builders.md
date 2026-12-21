@@ -20,7 +20,7 @@ One object holds everything the builders need to know about a table:
 | `Version` | bumped by every change of the name and of the three lists — the OPF compares it to drop its cached statements |
 | `PropCount`, `PropList` | the RTTI property list of `T`, read once in the constructor |
 
-`TdGOpf.Table` is such a descriptor: `Opf.Table.PrimaryKeys`, `Opf.Table.IgnoredFields` are the same lists described in [[Entities-and-mapping|Entities & mapping]].
+`TdGOpf.Table` is such a descriptor: `Opf.Table.PrimaryKeys`, `Opf.Table.IgnoredFields` are the same lists described in [[Entities & mapping|Entities-and-mapping]].
 
 ## The statement builders
 
@@ -100,7 +100,7 @@ All four descend from `TdGSqlBuilder<T>`, itself a `TdSqlBuilder` with the abstr
 
 ## The DDL builder
 
-`TdGCreateTableBuilder<T>` renders a `CREATE TABLE` from the same descriptor, in three dialects. It has its own page: [[DDL-and-migrations|DDL & migrations]].
+`TdGCreateTableBuilder<T>` renders a `CREATE TABLE` from the same descriptor, in three dialects. It has its own page: [[DDL & migrations|DDL-and-migrations]].
 
 ## The demo
 

@@ -106,7 +106,7 @@ The automated test suite runs against in-memory SQLite databases; the PostgreSQL
 
 ## Project facts
 
-- Current version: **4.1.5.1** (see [[Versioning-and-releases|Versioning & releases]]).
+- Current version: **4.1.5.1** (see [[Versioning & releases|Versioning-and-releases]]).
 - License: GNU LGPL 2.1 with a static-linking exception — you may link dOPF with independent modules and distribute the resulting executable under terms of your choice (`LICENSE.txt` in the repository).
 - Pure FCL: the library uses no LCL and works in console programs, services and GUI applications alike.
 - Copyright (C) 2014 Silvio Clecio; contributors are listed in `CONTRIBUTORS.txt`.

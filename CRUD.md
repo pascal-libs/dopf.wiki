@@ -1,6 +1,6 @@
 # CRUD
 
-The four persistence operations of an OPF and what each of them sends to the database. The statements below are the ones dOPF generated for the `TPerson` of the [[Getting-started|first program]] (properties `Id`, `Name`), captured from its log.
+The four persistence operations of an OPF and what each of them sends to the database. The statements below are the ones dOPF generated for the `TPerson` of the [[first program|Getting-started]] (properties `Id`, `Name`), captured from its log.
 
 ## The writes
 
@@ -31,7 +31,7 @@ On the plain `TdGOpf` flavour every call takes the entity as its first argument 
   "Query.Execute" requires an explicit transaction (Connection.StrictTransactions is enabled). Use Connection.StartTransaction ... Apply or Connection.RunInTransaction.
   ```
 
-  Open one with `Con.StartTransaction` … `Con.Commit`, or wrap the writes in `Con.RunInTransaction`. Details in [[Connection-and-transactions|Connection & transactions]].
+  Open one with `Con.StartTransaction` … `Con.Commit`, or wrap the writes in `Con.RunInTransaction`. Details in [[Connection & transactions|Connection-and-transactions]].
 - **The statement runs at once.** `Add` is exactly one `INSERT`, executed when the call is made. Nothing is buffered until a commit — a commit ends the transaction, it does not flush work. (A session in deferred mode is the one exception: it queues the writes and replays them at `Flush`, see [[Sessions]].)
 - **Every value is a bound parameter.** `:name` takes `Entity.Name` through `TParam.AsString`; a value never becomes part of the SQL text.
 - **The entity is checked first.** `nil` raises `EdOpf: Entity must not be nil.`; an OPF over `TObject` itself raises `EdOpf: Entity must not be TObject directly.`

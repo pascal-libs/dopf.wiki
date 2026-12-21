@@ -139,11 +139,11 @@ What is going on, line by line:
 
 **The connection.** `TdSQLdbConnector` is the SQLdb specialization of the generic `TdGConnection`. `Driver` is the SQLdb connector type (`sqlite3`, `postgresql`, `mysql57`, … — the same names `TSQLConnector.ConnectorType` takes), `Database` the database name or file. `Host`, `Port`, `User` and `Password` complete the set for a server. The driver must be linked in: that is what `sqlite3conn` in the `uses` clause does — SQLdb registers a driver when its unit is compiled into the program.
 
-**The entity class.** A plain class with published properties. Each published property becomes a column of the same name; `Id` is the primary key, because the table's primary key list defaults to `id`. The examples use `{$mode objfpc}{$H+}`, in which a class descending from `TObject` carries the RTTI of its published properties. Details in [[Entities-and-mapping|Entities & mapping]].
+**The entity class.** A plain class with published properties. Each published property becomes a column of the same name; `Id` is the primary key, because the table's primary key list defaults to `id`. The examples use `{$mode objfpc}{$H+}`, in which a class descending from `TObject` carries the RTTI of its published properties. Details in [[Entities & mapping|Entities-and-mapping]].
 
 **The OPF.** `specialize TdGSQLdbEntityOpf<TPerson>` is the data access object for `TPerson`; `'person'` names the table (the name is lower-cased and used unquoted in every statement, so it cannot carry a schema prefix or a reserved word). This flavour owns one `TPerson` instance, `Opf.Entity`, that every call works on; its sibling `TdGSQLdbOpf<TPerson>` takes the entity as an argument instead (`Add(APerson)`, `Get(APerson)`, …).
 
-**Raw SQL when you need it.** `TdSQLdbQuery` is a thin wrapper of `TSQLQuery`; here it creates the table. `Execute` runs a statement that returns no cursor, `Open` runs a select (see [[Connection-and-transactions|Connection & transactions]] for the rules both follow).
+**Raw SQL when you need it.** `TdSQLdbQuery` is a thin wrapper of `TSQLQuery`; here it creates the table. `Execute` runs a statement that returns no cursor, `Open` runs a select (see [[Connection & transactions|Connection-and-transactions]] for the rules both follow).
 
 **A unit of work.** `Con.StartTransaction` … `Con.Commit` bracket the writes. This is not optional: since dOPF 4.0 `StrictTransactions` is on by default and an `Add` outside a transaction raises `EdQuery`:
 
@@ -329,7 +329,7 @@ Three things in it are worth noticing:
 ## Where to go next
 
 - [[Architecture]] — the units and how they stack.
-- [[Connection-and-transactions|Connection & transactions]] — connecting to servers, `RunInTransaction`, the compatibility mode.
+- [[Connection & transactions|Connection-and-transactions]] — connecting to servers, `RunInTransaction`, the compatibility mode.
 - [[CRUD]], [[Querying]], [[Relations]] — the data paths.
-- [[DDL-and-migrations|DDL & migrations]] — let dOPF create the `person` table from `TPerson` instead of writing the `CREATE TABLE` by hand.
-- [[Testing-and-demos|Testing & demos]] — the other demo programs of the repository.
+- [[DDL & migrations|DDL-and-migrations]] — let dOPF create the `person` table from `TPerson` instead of writing the `CREATE TABLE` by hand.
+- [[Testing & demos|Testing-and-demos]] — the other demo programs of the repository.

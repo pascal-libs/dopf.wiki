@@ -113,7 +113,7 @@ The same split runs through the query class: `TdGQuery` fills and reads the obje
 
 ## How a write travels
 
-`Opf.Add` for the `TPerson` of the [[Getting-started|first program]], in the default strict mode:
+`Opf.Add` for the `TPerson` of the [[first program|Getting-started]], in the default strict mode:
 
 ```mermaid
 sequenceDiagram
@@ -181,7 +181,7 @@ Hmm — the last sentence ("an alias in raw SQL can feed a property of another n
 ## Ground rules
 
 - **Published properties are the columns.** There is no other mapping channel — no attributes, no fluent configuration. What does not fit goes through `IgnoredFields` / `WatchedFields` on the OPF's `Table`.
-- **Identifiers are vetted where they are bound to a name.** Criteria field names, the table and key columns of relation declarations and the identifiers of the DDL records are checked with one function, `dIsPlainIdentifier` — a letter or underscore first, then letters, digits and underscores — and a value with a space, a dot or a quote is refused before any SQL runs. Table names are the exception: they reach the SQL unquoted and unvetted, so a bad one fails at the server (see [[Entities-and-mapping|Entities & mapping]]).
+- **Identifiers are vetted where they are bound to a name.** Criteria field names, the table and key columns of relation declarations and the identifiers of the DDL records are checked with one function, `dIsPlainIdentifier` — a letter or underscore first, then letters, digits and underscores — and a value with a space, a dot or a quote is refused before any SQL runs. Table names are the exception: they reach the SQL unquoted and unvetted, so a bad one fails at the server (see [[Entities & mapping|Entities-and-mapping]]).
 - **Values are parameters.** A value never becomes part of an SQL string. The log shows it inline for readability only.
 - **A write needs an explicit transaction** (`StrictTransactions`, the default since 4.0).
 - **One failure type per layer**, all descending from `EdException`: `EdOpf` (persistence operations, relations, sessions), `EdQuery` (the query guards and the SQLdb query broker), `EdConnection` (connection checks), `EdSqlBuilder` and `EdTable` (builders, criteria, table descriptor), `EdMigrator` (migrations and schema diff), `EdNotImplemented` (an abstract broker method that was not overridden). Errors raised by the database itself come through unchanged (on SQLdb: `ESQLDatabaseError`).

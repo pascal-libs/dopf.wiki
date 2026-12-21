@@ -1,14 +1,14 @@
 **dOPF** — object persistence for Free Pascal / Lazarus
 
 - [[Home]]
-- [[Getting-started|Getting started]]
+- [[Getting started|Getting-started]]
 - [[Architecture]]
 
 **Using dOPF**
 
-- [[Connection-and-transactions|Connection & transactions]]
+- [[Connection & transactions|Connection-and-transactions]]
 - [[Logging]]
-- [[Entities-and-mapping|Entities & mapping]]
+- [[Entities & mapping|Entities-and-mapping]]
 - [[CRUD]]
 - [[Querying]]
 - [[Relations]]
@@ -16,19 +16,19 @@
 
 **Schema and SQL**
 
-- [[SQL-builders|SQL builders]]
-- [[DDL-and-migrations|DDL & migrations]]
+- [[SQL builders|SQL-builders]]
+- [[DDL & migrations|DDL-and-migrations]]
 
 **Extending**
 
-- [[Custom-brokers|Custom brokers]]
+- [[Custom brokers|Custom-brokers]]
 
 **Reference**
 
-- [[API-Reference|API reference]]
-- [[Testing-and-demos|Testing & demos]]
+- [[API reference|API-Reference]]
+- [[Testing & demos|Testing-and-demos]]
 - [[FAQ]]
-- [[Versioning-and-releases|Versioning & releases]]
+- [[Versioning & releases|Versioning-and-releases]]
 
 ---
 

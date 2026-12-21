@@ -150,7 +150,7 @@ Opf.List(People, nil, 'select * from person', False);
 
 ## Reads and transactions
 
-A select needs no explicit transaction. SQLdb opens one implicitly on the first statement, so after a read `Con.InTransaction` is already `True`. A `Con.StartTransaction` that follows such a read does not fail — it **adopts** the open transaction and logs `Connection.StartTransaction adopts the active transaction` — and the next `Commit` ends it. See [[Connection-and-transactions|Connection & transactions]].
+A select needs no explicit transaction. SQLdb opens one implicitly on the first statement, so after a read `Con.InTransaction` is already `True`. A `Con.StartTransaction` that follows such a read does not fail — it **adopts** the open transaction and logs `Connection.StartTransaction adopts the active transaction` — and the next `Commit` ends it. See [[Connection & transactions|Connection-and-transactions]].
 
 ## Lists of related rows
 
