@@ -16,15 +16,15 @@ No attributes, no mapping files, no base class to inherit: the published propert
 
 | | |
 |---|---|
-| **CRUD from published properties** | `Add`, `Modify`, `Remove`, `Get` generate their statement from the entity's published properties and bind every value as a parameter. Generated keys are read back into the entity. See [[Entities-and-mapping|Entities & mapping]] and [[CRUD|]]. |
-| **Typed criteria** | `TdCriteria.Create.Eq('name', 'Waldir').OrderBy('id', False)` renders `WHERE name = :d_c0 ORDER BY id desc`. Field names are vetted, values are bound — there is no string to escape. See [[Querying|]]. |
-| **Relations** | `HasOne`, `HasMany`, `BelongsTo`, `BelongsToMany` declared in the entity's `ConfigureRelations`, with lazy loading, batch loading (`IN (...)`, chunked) and eager loading (`LEFT JOIN`). See [[Relations|]]. |
-| **Sessions** | One object instance per database row (an identity map), a unit of work with a dirty check, deferred writes and transaction scopes. See [[Sessions|]]. |
-| **Strict transactions** | Since 4.0 a write outside an explicit transaction raises `EdQuery` instead of running uncommitted or being dropped silently. See [[Connection-and-transactions|Connection & transactions]]. |
-| **SQL builders, DDL, migrations** | Standalone `SELECT`/`INSERT`/`UPDATE`/`DELETE` builders, a `CREATE TABLE` builder that reads the entity and speaks the SQLite, PostgreSQL and MySQL dialects, a versioned migrator and a schema diff. See [[SQL-builders|SQL builders]] and [[DDL-and-migrations|DDL & migrations]]. |
-| **Nullable columns** | `TdNullableInt`, `TdNullableStr` and the like keep `NULL` apart from a real `0` or empty string. See [[Entities-and-mapping|Entities & mapping]]. |
-| **Logging** | Every statement and transaction call can be logged to a file and to an event of your own. See [[Logging|]]. |
-| **Pluggable back end** | The core knows nothing about SQLdb: a pair of broker classes adapts it, and you can write your own. See [[Custom-brokers|Custom brokers]]. |
+| **CRUD from published properties** | `Add`, `Modify`, `Remove`, `Get` generate their statement from the entity's published properties and bind every value as a parameter. Generated keys are read back into the entity. See [Entities & mapping](/pascal-libs/dopf/wiki/Entities-and-mapping) and [CRUD](/pascal-libs/dopf/wiki/CRUD). |
+| **Typed criteria** | `TdCriteria.Create.Eq('name', 'Waldir').OrderBy('id', False)` renders `WHERE name = :d_c0 ORDER BY id desc`. Field names are vetted, values are bound — there is no string to escape. See [Querying](/pascal-libs/dopf/wiki/Querying). |
+| **Relations** | `HasOne`, `HasMany`, `BelongsTo`, `BelongsToMany` declared in the entity's `ConfigureRelations`, with lazy loading, batch loading (`IN (...)`, chunked) and eager loading (`LEFT JOIN`). See [Relations](/pascal-libs/dopf/wiki/Relations). |
+| **Sessions** | One object instance per database row (an identity map), a unit of work with a dirty check, deferred writes and transaction scopes. See [Sessions](/pascal-libs/dopf/wiki/Sessions). |
+| **Strict transactions** | Since 4.0 a write outside an explicit transaction raises `EdQuery` instead of running uncommitted or being dropped silently. See [Connection & transactions](/pascal-libs/dopf/wiki/Connection-and-transactions). |
+| **SQL builders, DDL, migrations** | Standalone `SELECT`/`INSERT`/`UPDATE`/`DELETE` builders, a `CREATE TABLE` builder that reads the entity and speaks the SQLite, PostgreSQL and MySQL dialects, a versioned migrator and a schema diff. See [SQL builders](/pascal-libs/dopf/wiki/SQL-builders) and [DDL & migrations](/pascal-libs/dopf/wiki/DDL-and-migrations). |
+| **Nullable columns** | `TdNullableInt`, `TdNullableStr` and the like keep `NULL` apart from a real `0` or empty string. See [Entities & mapping](/pascal-libs/dopf/wiki/Entities-and-mapping). |
+| **Logging** | Every statement and transaction call can be logged to a file and to an event of your own. See [Logging](/pascal-libs/dopf/wiki/Logging). |
+| **Pluggable back end** | The core knows nothing about SQLdb: a pair of broker classes adapts it, and you can write your own. See [Custom brokers](/pascal-libs/dopf/wiki/Custom-brokers). |
 
 ## How the pieces fit
 
@@ -87,22 +87,22 @@ The automated test suite runs against in-memory SQLite databases; the PostgreSQL
 
 | Page | What it covers |
 |---|---|
-| [[Getting-started|Getting started]] | Installing the package and writing the first program |
-| [[Architecture|]] | Units, layers, ownership, how a statement travels |
-| [[Connection-and-transactions|Connection & transactions]] | Connecting, transactions, the strict mode |
-| [[Logging|]] | The built-in logger |
-| [[Entities-and-mapping|Entities & mapping]] | Entity classes, property-to-column mapping, nullable values, `UseUtf8` |
-| [[CRUD|]] | `Add`, `Modify`, `Remove`, `Get`, write events |
-| [[Querying|]] | Lists, criteria, raw SQL through `Search` |
-| [[Relations|]] | Declaring and loading relations |
-| [[Sessions|]] | Identity map, deferred writes, transaction scopes |
-| [[SQL-builders|SQL builders]] | Statement builders used stand-alone |
-| [[DDL-and-migrations|DDL & migrations]] | `CREATE TABLE` from an entity, versioned migrations, schema diff |
-| [[Custom-brokers|Custom brokers]] | Adapting dOPF to another database API |
-| [[API-Reference|API reference]] | One page per unit |
-| [[Testing-and-demos|Testing & demos]] | Running the tests, the demo programs |
-| [[FAQ|]] | Common questions |
-| [[Versioning-and-releases|Versioning & releases]] | Version numbers, releases, OPM publication |
+| [Getting started](/pascal-libs/dopf/wiki/Getting-started) | Installing the package and writing the first program |
+| [Architecture](/pascal-libs/dopf/wiki/Architecture) | Units, layers, ownership, how a statement travels |
+| [Connection & transactions](/pascal-libs/dopf/wiki/Connection-and-transactions) | Connecting, transactions, the strict mode |
+| [Logging](/pascal-libs/dopf/wiki/Logging) | The built-in logger |
+| [Entities & mapping](/pascal-libs/dopf/wiki/Entities-and-mapping) | Entity classes, property-to-column mapping, nullable values, `UseUtf8` |
+| [CRUD](/pascal-libs/dopf/wiki/CRUD) | `Add`, `Modify`, `Remove`, `Get`, write events |
+| [Querying](/pascal-libs/dopf/wiki/Querying) | Lists, criteria, raw SQL through `Search` |
+| [Relations](/pascal-libs/dopf/wiki/Relations) | Declaring and loading relations |
+| [Sessions](/pascal-libs/dopf/wiki/Sessions) | Identity map, deferred writes, transaction scopes |
+| [SQL builders](/pascal-libs/dopf/wiki/SQL-builders) | Statement builders used stand-alone |
+| [DDL & migrations](/pascal-libs/dopf/wiki/DDL-and-migrations) | `CREATE TABLE` from an entity, versioned migrations, schema diff |
+| [Custom brokers](/pascal-libs/dopf/wiki/Custom-brokers) | Adapting dOPF to another database API |
+| [API reference](/pascal-libs/dopf/wiki/API-Reference) | One page per unit |
+| [Testing & demos](/pascal-libs/dopf/wiki/Testing-and-demos) | Running the tests, the demo programs |
+| [FAQ](/pascal-libs/dopf/wiki/FAQ) | Common questions |
+| [Versioning & releases](/pascal-libs/dopf/wiki/Versioning-and-releases) | Version numbers, releases, OPM publication |
 
 ## Project facts
 
